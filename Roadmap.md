@@ -3,8 +3,6 @@
 > User Interface Design
 
 
-{|
-|No. || Desc || Status
-|-
-|1.1 || getAccountSettings() || Done
-|}
+|No. | Description | Status|
+|-----|---------------------------------------|-------|
+|1.1 | Designing UI for GSAK to have all of the functionalities contained in gephi | In Progress
