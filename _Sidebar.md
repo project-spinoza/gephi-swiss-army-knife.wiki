@@ -1,5 +1,5 @@
 **User Documentation**
-* [Getting Started Guide](http://gsak/getting-started-guide.html)
-* [Prerequisites](http://gsak/getting-started-guide.html)
-* [Setup](http://gsak/getting-started-guide.html)
-* [Running Examples](http://gsak/getting-started-guide.html)
+* [Getting Started Guide](https://github.com/project-spinoza/gephi-swiss-army-knife/wiki)
+* [Prerequisites](https://github.com/project-spinoza/gephi-swiss-army-knife/wiki)
+* [Setup](https://github.com/project-spinoza/gephi-swiss-army-knife/wiki)
+* [Running Examples](https://github.com/project-spinoza/gephi-swiss-army-knife/wiki)
