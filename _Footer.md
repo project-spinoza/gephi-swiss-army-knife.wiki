@@ -1,1 +1,1 @@
-Gephi Swiss Army Knife [Home](https://github.com/project-spinoza/gephi-swiss-army-knife)
+Gephi Swiss Army Knife [Home](https://github.com/project-spinoza/gephi-swiss-army-knife) | [Architecture](https://github.com/project-spinoza/gephi-swiss-army-knife/wiki/gsak-architecture) | [Roadmap](https://github.com/project-spinoza/gephi-swiss-army-knife/wiki/Roadmap)
