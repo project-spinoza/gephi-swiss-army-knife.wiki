@@ -4,7 +4,7 @@
 
 
 |No. | Description | Status|
-|-----|---------------------------------------|----------|
+|-----|-------------------------------------|--------------|
 |1.1 | Designing UI for GSAK to have all of the functionalities contained in the Gephi | In Progress
 
 <br><br>
