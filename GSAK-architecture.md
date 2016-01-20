@@ -1,4 +1,4 @@
-## gephi-swiss-army-knife architecture
+## gephi-swiss-army-knife
 
 #### Usage Patterns
 * the primary usage of gsak is to provide a simple and interactive web based platform for visualization
