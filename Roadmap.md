@@ -16,7 +16,7 @@
 
 |No. | Description | Status|
 |-----|---------------------------------------|----------|
-|2.1 | Importing data from files supported by Gephi. | Pending
+|2.1 | Importing data from files supported by Gephi. | In Progress
 
 <br><br>
 
@@ -26,7 +26,7 @@
 
 |No. | Description | Status|
 |-----|---------------------------------------|----------|
-|3.1 | visualizing the imported graph using sigmaJs | Pending
+|3.1 | visualizing the imported graph using sigmaJs | In Progress
 
 
 <br><br>
