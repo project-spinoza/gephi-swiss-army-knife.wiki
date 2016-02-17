@@ -10,79 +10,80 @@
 
 <br><br>
 
-> #### `M2_--_--_2016`
+> #### `M2_JAN_END_2016`
 > Graph Importers
 
 
 |No. | Description | Status|
 |-----|---------------------------------------|----------|
-|2.1 | Importing data from files supported by Gephi. | In Progress
+|2.1 | Importing data from files supported by Gephi. | Done.
 
 <br><br>
 
-> #### `M3_--_--_2016`
-> Visualize
+> #### `M3_FEB_MID_2016`
+> Visualize & Layouts
 
 
 |No. | Description | Status|
 |-----|---------------------------------------|----------|
-|3.1 | visualizing the imported graph using sigmaJs | In Progress
+|3.1 | visualizing the imported graph using sigmaJs | Done.
+|3.2 | Layout Implementations | Done.
 
 
 <br><br>
 
-> #### `M4_--_--_2016`
-> statistics metrics
-
-
-|No. | Description | Status|
-|-----|---------------------------------------|----------|
-|4.1 | use metrics algorithm and generate result for each node. | Pending
-
-
-<br><br>
-
-> #### `M5_--_--_2016`
-> Manipulate
-
-
-|No. | Description | Status|
-|-----|---------------------------------------|----------|
-|5.1 | create graph programmatically | Pending
-
-<br><br>
-
-> #### `M6_--_--_2016`
-> Ranking
-
-
-|No. | Description | Status|
-|-----|---------------------------------------|----------|
-|6.1 | rank by color <br> rank by size | Pending
-
-<br><br>
-
-> #### `M7_--_--_2016`
-> partition
-
-
-|No. | Description | Status|
-|-----|---------------------------------------|----------|
-|7.1 | color nodes, edges by a specific column attribute value | Pending
-
-<br><br>
-
-> #### `M8_--_--_2016`
+> #### `M4_FEB_END_2016`
 > Filter
 
 
 |No. | Description | Status|
 |-----|---------------------------------------|----------|
-|8.1 | filter graph based on different attributes/attribute values | Pending
+|4.1 | filter graph based on different attributes/attribute values | In Progress
+
+<br><br>
+> #### `M5_FEB_END_2016`
+> statistics metrics
+
+
+|No. | Description | Status|
+|-----|---------------------------------------|----------|
+|5.1 | use metrics algorithm and generate result for each node. | Pending
+
 
 <br><br>
 
-> #### `M9_--_--_2016`
+> #### `M6_MARCH_MID_2016`
+> Manipulate
+
+
+|No. | Description | Status|
+|-----|---------------------------------------|----------|
+|6.1 | create graph programmatically | Pending
+
+<br><br>
+
+> #### `M7_MARCH_MID_2016`
+> Ranking
+
+
+|No. | Description | Status|
+|-----|---------------------------------------|----------|
+|7.1 | rank by color <br> rank by size | Pending
+
+<br><br>
+
+> #### `M8_MARCH_END_2016`
+> partition
+
+
+|No. | Description | Status|
+|-----|---------------------------------------|----------|
+|8.1 | color nodes, edges by a specific column attribute value | Pending
+
+<br><br>
+
+
+> #### `M9_MARCH_END_2016`
 > preview
 
 
@@ -113,7 +114,6 @@
 |No. | Description | Status|
 |-----|---------------------------------------|----------|
 |11.1 | Improvements to the implemented functionalities | Pending
-
 
 
 
