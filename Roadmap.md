@@ -33,13 +33,13 @@
 <br><br>
 
 > #### `M4_FEB_END_2016`
-> Filter
+> Filter , statistics metrics
 
 
 |No. | Description | Status|
 |-----|---------------------------------------|----------|
-|4.1 | filter graph based on different attributes/attribute values | Done
-|4.2 | use metrics algorithm and generate result for each node. | Done
+|4.1 | filter graph based on different attributes/attribute values | In-Progress
+|4.2 | Graph statistics | Done
 
 <br><br>
 > #### `M6_MARCH_MID_2016`
@@ -48,7 +48,7 @@
 
 |No. | Description | Status|
 |-----|---------------------------------------|----------|
-|5.1 | use metrics algorithm and generate result for each node. | Done
+|5.1 | Work on graph preview | Pending
 
 
 <br><br>
