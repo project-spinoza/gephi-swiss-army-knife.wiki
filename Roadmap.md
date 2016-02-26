@@ -6,7 +6,7 @@
 |No. | Description | Status|
 |-----|-------------------------------------|--------------|
 |1.1 | Designing UI for GSAK to have all of the functionalities contained in the Gephi | Done
-|1.2 | UI implementation AND Integration to VERTx| In Progress
+|1.2 | UI implementation | In Progress
 
 <br><br>
 
@@ -60,7 +60,6 @@
 |No. | Description | Status|
 |-----|---------------------------------------|----------|
 |6.1 | create graph programmatically | Pending
-|6.2 | Work on graph preview | Pending
 
 <br><br>
 
