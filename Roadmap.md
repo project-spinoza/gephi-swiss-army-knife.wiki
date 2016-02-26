@@ -6,7 +6,7 @@
 |No. | Description | Status|
 |-----|-------------------------------------|--------------|
 |1.1 | Designing UI for GSAK to have all of the functionalities contained in the Gephi | Done
-|1.2 | UI implementation | In Progress
+|1.2 | UI implementation AND Integration to VERTx| In Progress
 
 <br><br>
 
@@ -38,31 +38,33 @@
 
 |No. | Description | Status|
 |-----|---------------------------------------|----------|
-|4.1 | filter graph based on different attributes/attribute values | In Progress
+|4.1 | filter graph based on different attributes/attribute values | Done
+|4.2 | use metrics algorithm and generate result for each node. | Done
 
 <br><br>
-> #### `M5_FEB_END_2016`
+> #### `M6_MARCH_MID_2016`
 > statistics metrics
 
 
 |No. | Description | Status|
 |-----|---------------------------------------|----------|
-|5.1 | use metrics algorithm and generate result for each node. | Pending
+|5.1 | use metrics algorithm and generate result for each node. | Done
 
 
 <br><br>
 
-> #### `M6_MARCH_MID_2016`
+> #### `M6_MARCH_END_2016`
 > Manipulate
 
 
 |No. | Description | Status|
 |-----|---------------------------------------|----------|
 |6.1 | create graph programmatically | Pending
+|6.2 | Work on graph preview | Pending
 
 <br><br>
 
-> #### `M7_MARCH_MID_2016`
+> #### `M7_APRIL_MID_2016`
 > Ranking
 
 
@@ -72,27 +74,13 @@
 
 <br><br>
 
-> #### `M8_MARCH_END_2016`
+> #### `M8_APRIL_END_2016`
 > partition
 
 
 |No. | Description | Status|
 |-----|---------------------------------------|----------|
 |8.1 | color nodes, edges by a specific column attribute value | Pending
-
-<br><br>
-
-
-> #### `M9_MARCH_END_2016`
-> preview
-
-
-|No. | Description | Status|
-|-----|---------------------------------------|----------|
-|9.1 | Work on graph preview | Pending
-
-
-
 
 <br><br>
 
