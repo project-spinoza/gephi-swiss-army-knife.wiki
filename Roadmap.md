@@ -69,7 +69,7 @@
 
 |No. | Description | Status|
 |-----|---------------------------------------|----------|
-|7.1 | rank by color <br> rank by size | Pending
+|7.1 | color by Rank <br> size by Rank | In-Progress
 
 <br><br>
 
@@ -79,7 +79,7 @@
 
 |No. | Description | Status|
 |-----|---------------------------------------|----------|
-|8.1 | color nodes, edges by a specific column attribute value | Pending
+|8.1 | color nodes, edges by a specific column attribute value | In-Progress
 
 <br><br>
 
