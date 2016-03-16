@@ -53,12 +53,17 @@
 
 <br><br>
 > #### `M6_MARCH_MID_2016`
-> statistics metrics
+> statistics metrics (visual graph)
 
 
 |No. | Description | Status|
 |-----|---------------------------------------|----------|
-|5.1 | Work on graph preview | Pending
+|5.1 | Average Degree | Done
+|5.2 | Avg. weighted Degree | Done
+|5.3 | Modularity | Done
+|5.4 | PageRank | Done
+|5.5 | Graph strongly and weakly connected components | Done
+|5.6 | Graph Density | In Progress
 
 
 <br><br>
@@ -111,5 +116,4 @@
 |No. | Description | Status|
 |-----|---------------------------------------|----------|
 |11.1 | Improvements to the implemented functionalities | Pending
-
 
