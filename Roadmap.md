@@ -53,7 +53,7 @@
 
 <br><br>
 > #### `M6_MARCH_MID_2016`
-> statistics metrics (visual graph)
+> statistics metrics (Network Overview)
 
 
 |No. | Description | Status|
@@ -64,6 +64,19 @@
 |5.4 | PageRank | Done
 |5.5 | Graph strongly and weakly connected components | Done
 |5.6 | Graph Density | In Progress
+
+> statistics metrics (Node Overview)
+
+|No. | Description | Status|
+|-----|---------------------------------------|----------|
+|5.7 | Avg. Clustering Coefficient | Pending
+|5.8 | EigenVector Centrality | Pending
+
+> statistics metrics (Edge Overview)
+
+|No. | Description | Status|
+|-----|---------------------------------------|----------|
+|5.9 | Avg. Path Length | Pending
 
 
 <br><br>
@@ -116,4 +129,3 @@
 |No. | Description | Status|
 |-----|---------------------------------------|----------|
 |11.1 | Improvements to the implemented functionalities | Pending
-
