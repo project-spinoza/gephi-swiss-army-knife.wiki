@@ -28,6 +28,16 @@
 |-----|---------------------------------------|----------|
 |3.1 | visualizing the imported graph using sigmaJs | Done.
 |3.2 | Layout Implementations | Done.
+|3.3 | Rotate Layout | Done.
+|3.4 | Scale Layout | Done.
+|3.5 | Force Atlas Layout | Done.
+|3.6 | Fruchterman Reigngold Layout | Done.
+|3.7 | Label Adjust Layout | Done.
+|3.8 | No overlap Layout | Done.
+|3.9 | OpenOrd Layout | Done.
+|3.10 | Random Layout | Done.
+|3.11 | YifanHu Layout | Done.
+|3.12 | YifanHu Proportional Layout | Done.
 
 
 <br><br>
@@ -101,6 +111,5 @@
 |No. | Description | Status|
 |-----|---------------------------------------|----------|
 |11.1 | Improvements to the implemented functionalities | Pending
-
 
 
