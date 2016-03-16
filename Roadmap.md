@@ -52,7 +52,7 @@
 |4.2 | Graph statistics | Done
 
 <br><br>
-> #### `M6_MARCH_MID_2016`
+> #### `M6_MARCH_END_2016`
 > statistics metrics (Network Overview)
 
 
